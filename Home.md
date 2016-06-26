@@ -11,13 +11,12 @@ Sena-apiは、Senaアプリケーションのデータを読み書きするプ�
 * [レスポンス](#response)
     * [正常レスポンス](#response_success)
     * [異常レスポンス](#response_error)
-* [機能 エンドポイント概要](#function)
-    * [users](#users)
-    * [account_stocks](#account_stocks)
 
 
 
 ### <a name="auth" />ユーザー認証
+ユーザー認証は、「[[POST] /users/create](1.1.0_users_login)」で発行されるアクセストークン`accessToken`にて認証が行われます。<br>
+アクセストークンを紛失した場合、「[[POST] /users/access_token](1.1.0_users_access_token)」にて再発行可能です。
 
 
 
@@ -68,15 +67,3 @@ WebAPIリクエストに対するレスポンスの説明です。
   "result": 999
 }
 ```
-
-
-
-### <a name="function" />機能 エンドポイント概要
-
-
-
-#### <a name="users" />users
-
-
-
-#### <a name="account_stocks" />account_stocks
